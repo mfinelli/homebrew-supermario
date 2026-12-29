@@ -7,6 +7,14 @@ class VirtViewer < Formula
   license "GPL-2.0-or-later"
   head "https://gitlab.com/virt-viewer/virt-viewer.git", branch: "master"
 
+  bottle do
+    root_url "https://github.com/mfinelli/homebrew-supermario/releases/download/virt-viewer-11.0"
+    sha256 arm64_golden_gate: "a27a2ef19b6b78f60fed9301749bdf4ba801946d2bf4687e67011295a9331277"
+    sha256 arm64_tahoe:       "754efdb1d340aa61b048b0e517441db1eb7b62fe3156a9d8217da12da2bafa1d"
+    sha256 arm64_sequoia:     "4f760fd50a2dfdc6024254c5872b3ecca5210120d1b9d1a02669d568b9d5fa10"
+    sha256 x86_64_linux:      "e0ee043121b39ec7c73a664f1de7fef7bb4b687597e1ec63162cfce1b8d4fe15"
+  end
+
   depends_on "gettext" => :build
   depends_on "meson" => :build
   depends_on "ninja" => :build
